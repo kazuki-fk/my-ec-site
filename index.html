@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>簡易ECサイト</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>=== 簡易ECシステムへようこそ ===</h1>
+
+    <div class="product-card">
+        <h3>スニーカー</h3>
+        <img src="images/###" alt="スニーカー" class="product-img">
+
+        <p>価格: 12,800円 (税込: 14,080円)</p>
+        <p>在庫: 10</p>
+        <input type="number" value="1" min="1" style="width: 50px;">
+        <button class="buy-button">購入する</button>
+    </div>
+
+    <div class="product-card">
+        <h3>Tシャツ</h3>
+        <img src="images/###" alt="スニーカー" class="product-img">
+
+        <p>価格: 5,000円 (税込: 5,500円)</p>
+        <p>在庫: 20</p>
+        <input type="number" value="1" min="1" style="width: 50px;">
+        <button class="buy-button">購入する</button>
+    </div>
+
+    <div class="product-card">
+        <h3>スニーカー</h3>
+        <img src="images/###" alt="スニーカー" class="product-img">
+        
+        <p>価格: 12,800円 (税込: 14,080円)</p>
+        <p>在庫: 10</p>
+        <input type="number" value="1" min="1">
+        <button class="buy-button">購入する</button>
+    </div>
+
+    <hr>
+    <div id="cart-summary">
+        <h2>本日の最終在庫状況</h2>
+        <p>在庫総額: <span id="total-price">0</span>円</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

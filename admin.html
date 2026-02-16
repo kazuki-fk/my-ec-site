@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>【管理用】在庫管理システム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body"> <h1>=== 在庫管理パネル ===</h1>
+<div class="admin-card">
+    <h3>スニーカー 在庫管理</h3>
+    <p>現在庫: <span id="admin-stock-0"></span>個</p>
+    <input type="number" id="restock-0" value="5">
+    <button class="admin-button" onclick="restock(0)">入荷する</button>
+</div>
+
+<div class="admin-card">
+    <h3>Tシャツ 在庫管理</h3>
+    <p>現在庫: <span id="admin-stock-1"></span>個</p>
+    <input type="number" id="restock-1" value="5">
+    <button class="admin-button" onclick="restock(1)">入荷する</button>
+</div>
+
+<div class="admin-card">
+    <h3>MA-1 在庫管理</h3>
+    <p>現在庫: <span id="admin-stock-2"></span>個</p>
+    <input type="number" id="restock-2" value="5">
+    <button class="admin-button" onclick="restock(2)">入荷する</button>
+
+
+</div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
